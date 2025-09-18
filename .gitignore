@@ -1,0 +1,29 @@
+# MATLAB autosave and backup
+*.asv
+*.m~
+*.mex*
+*.p
+*.bak
+
+# MATLAB live scripts auto backups
+*.mlx.autosave
+
+# Project files and caches
+*.prj
+*.mlproj
+*.mlprojx
+*.mltbx
+resources/project/*/Root.type.ProjectPath*
+resources/project/*/Shadow*
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+*.tmp
+
+# Large data (adjust to your needs)
+data/**/*
+!data/README.md

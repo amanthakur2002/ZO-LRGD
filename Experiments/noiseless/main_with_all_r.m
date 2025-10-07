@@ -10,7 +10,7 @@ f = @(X,Y,theta) norm(X*theta - Y, 2).^2;
 %% Synthetic data (fixed, planted rank r_data = 40)
 n = 10;                    % NOTE: rank(X) <= min(n,p,r_data) = 10 here
 p = 25;
-r_data = 2;               % planted factor size (kept fixed)
+r_data = 10;               % planted factor size (kept fixed)
 U = randn(n, r_data);
 V = randn(p, r_data);
 X = U * V';

@@ -1,7 +1,7 @@
 clear all; close all; clc; rng(0);
 
 %% === USER PARAMETERS ===
-num_runs = 1;  % Number of times to run with same initial conditions (CHANGE THIS)
+num_runs = 200;  % Number of times to run with same initial conditions (CHANGE THIS)
 
 %% Least squares cost (CLEAN)
 f = @(X,Y,theta) norm(X*theta - Y, 2).^2;
@@ -11,8 +11,8 @@ sigma2_bound = 1e-1;                           % Var(n) <= sigma2_bound
 % We'll create noise function inside each run to ensure independence
 %% Synthetic data (fixed, planted rank r_data = 5)
 n = 10;                    % NOTE: rank(X) <= min(n,p,r_data) = 10 here
-p = 25;
-r_data = 2;                % planted factor size (kept fixed)
+p = 50;
+r_data = 10;                % planted factor size (kept fixed)
 U = randn(n, r_data);
 V = randn(p, r_data);
 X = U * V';

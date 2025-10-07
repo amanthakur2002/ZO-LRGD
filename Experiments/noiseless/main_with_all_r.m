@@ -2,14 +2,14 @@
 %then plots the function value w.r.t oracle calls for different assumed low
 %rank values that shows the convergence easily and plots an table that
 %shows the oracle calls required for corresponding rank r
-clear all; close all; clc; rng(0);
+% clear all; close all; clc; rng(0);
 
 %% Least squares cost
 f = @(X,Y,theta) norm(X*theta - Y, 2).^2;
 
 %% Synthetic data (fixed, planted rank r_data = 40)
 n = 10;                    % NOTE: rank(X) <= min(n,p,r_data) = 10 here
-p = 25;
+p = 50;
 r_data = 10;               % planted factor size (kept fixed)
 U = randn(n, r_data);
 V = randn(p, r_data);
